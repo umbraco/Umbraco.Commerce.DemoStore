@@ -11,8 +11,8 @@
 
     <ItemGroup>
         <PackageReference Include="Flurl.Http" Version="4.0.2" />
-        <PackageReference Include="Umbraco.Cms" Version="19.0.0-rc1" />
-        <PackageReference Include="Umbraco.Commerce" Version="19.0.0-rc.1" />
+        <PackageReference Include="Umbraco.Cms" Version="19.0.0-rc4" />
+        <PackageReference Include="Umbraco.Commerce" Version="19.0.0-rc.2" />
     </ItemGroup>
 
     <ItemGroup>
